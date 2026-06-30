@@ -425,7 +425,7 @@ export const PRODUCTS = [
     brand: "ClearVue",
     price: 3500,
     images: [
-      "https://images.unsplash.com/photo-1577401132921-657754b207e9?w=600&q=80",
+      "/images/contact_lens.png",
     ],
     description: "Daily disposable contact lenses with high moisture content. Ultra-thin design for all-day comfort.",
     frameShape: "N/A",
@@ -446,7 +446,7 @@ export const PRODUCTS = [
     brand: "ClearVue",
     price: 4500,
     images: [
-      "https://images.unsplash.com/photo-1577401132921-657754b207e9?w=600&q=80",
+      "/images/contact_lens.png",
     ],
     description: "Monthly silicone hydrogel lenses with superior oxygen permeability. Extended comfort for long days.",
     frameShape: "N/A",
@@ -467,7 +467,7 @@ export const PRODUCTS = [
     brand: "IrisArt",
     price: 5500,
     images: [
-      "https://images.unsplash.com/photo-1577401132921-657754b207e9?w=600&q=80",
+      "/images/contact_lens.png",
     ],
     description: "Natural-looking colored contact lenses in stunning hazel. Available with or without prescription power.",
     frameShape: "N/A",
@@ -487,7 +487,7 @@ export const PRODUCTS = [
     brand: "ClearVue",
     price: 6000,
     images: [
-      "https://images.unsplash.com/photo-1577401132921-657754b207e9?w=600&q=80",
+      "/images/contact_lens.png",
     ],
     description: "Toric lenses designed specifically for astigmatism correction. Stable rotation and crisp vision at all distances.",
     frameShape: "N/A",
@@ -705,7 +705,7 @@ Every pair of Jicho sunglasses comes with certified UV400 protection — because
     slug: "contact-lens-care-guide",
     title: "The Ultimate Contact Lens Care Guide",
     excerpt: "Proper lens care prevents infections and keeps your eyes healthy. Follow these essential dos and don'ts.",
-    coverImage: "https://images.unsplash.com/photo-1577401132921-657754b207e9?w=600&q=80",
+    coverImage: "/images/contact_lens.png",
     author: "Dr. Grace Njeri",
     category: "Eye Health",
     publishedAt: "2025-04-25",

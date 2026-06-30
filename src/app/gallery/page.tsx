@@ -8,7 +8,7 @@ export const metadata = {
 };
 
 const LOOKBOOK_IMAGES = [
-  "https://images.unsplash.com/photo-1589828135899-27083f21132a?w=800&q=80",
+  "/images/home_banner.png",
   "https://images.unsplash.com/photo-1555421689-491a97ff2040?w=800&q=80",
   "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=800&q=80",
   "https://images.unsplash.com/photo-1509695507497-903c140c43b0?w=800&q=80",

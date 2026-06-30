@@ -138,7 +138,7 @@ export default function Home() {
                 className="absolute top-10 right-10 w-[80%] h-[80%] rounded-[2rem] overflow-hidden shadow-2xl"
               >
                 <Image
-                  src="https://images.unsplash.com/photo-1589828135899-27083f21132a?w=1200&q=80"
+                  src="/images/home_banner.png"
                   alt="Woman wearing stylish glasses"
                   fill
                   className="object-cover"
@@ -150,7 +150,7 @@ export default function Home() {
                 className="absolute bottom-10 left-0 w-[50%] h-[50%] rounded-[2rem] overflow-hidden shadow-2xl border-4 border-white"
               >
                 <Image
-                  src="https://images.unsplash.com/photo-1509695507497-903c140c43b0?w=800&q=80"
+                  src="/images/home_secondary.png"
                   alt="Close up of eyewear"
                   fill
                   className="object-cover"
