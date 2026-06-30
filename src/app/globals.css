@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-primary: #0e4f5c;
+  --color-brand-primary-light: #1a7a8a;
+  --color-brand-primary-dark: #093a44;
+  --color-brand-accent: #ff8552;
+  --color-brand-accent-light: #ffb08a;
+  --color-brand-accent-dark: #e06a3a;
+  --color-brand-background: #fafaf8;
+  --color-brand-surface: #ffffff;
+  --color-brand-surface-alt: #f0f0ee;
+  --color-brand-text: #2b2b2b;
+  --color-brand-text-muted: #6b6b6b;
+  --color-brand-text-light: #9b9b9b;
+  --color-brand-success: #2ecc71;
+  --color-brand-error: #e74c3c;
+  --color-brand-warning: #f39c12;
+}
+
+@layer base {
+  :root {
+    --background: 60 9% 98%;
+    --foreground: 0 0% 17%;
+    
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 17%;
+    
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 17%;
+    
+    --primary: 190 73% 20%;
+    --primary-foreground: 0 0% 100%;
+    
+    --secondary: 17 100% 66%;
+    --secondary-foreground: 0 0% 100%;
+    
+    --muted: 60 5% 94%;
+    --muted-foreground: 0 0% 42%;
+    
+    --accent: 17 100% 66%;
+    --accent-foreground: 0 0% 100%;
+    
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 89%;
+    --input: 0 0% 89%;
+    --ring: 190 73% 20%;
+
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-brand-background text-brand-text font-sans antialiased selection:bg-brand-primary selection:text-white;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold tracking-tight text-brand-primary-dark;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
