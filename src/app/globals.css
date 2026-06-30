@@ -54,7 +54,7 @@
 
 @layer base {
   * {
-    @apply border-border;
+    @apply border-gray-200;
   }
   body {
     @apply bg-brand-background text-brand-text font-sans antialiased selection:bg-brand-primary selection:text-white;
