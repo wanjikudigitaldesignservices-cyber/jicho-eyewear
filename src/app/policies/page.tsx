@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ShieldCheck, Truck, RefreshCw, CreditCard, ChevronRight } from "lucide-react";
+import { ShieldCheck, Truck, RefreshCw, CreditCard, ChevronRight, CheckCircle2 } from "lucide-react";
 import { INSURANCE_PARTNERS } from "@/lib/data";
 
 export const metadata = {

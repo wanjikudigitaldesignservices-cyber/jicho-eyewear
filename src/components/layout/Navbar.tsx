@@ -59,8 +59,8 @@ export default function Navbar() {
               <div
                 key={link.label}
                 className="relative"
-                onMouseEnter={() => link.children && setActiveDropdown(link.label)}
-                onMouseLeave={() => link.children && setActiveDropdown(null)}
+                onMouseEnter={() => 'children' in link && setActiveDropdown(link.label)}
+                onMouseLeave={() => 'children' in link && setActiveDropdown(null)}
               >
                 <Link
                   href={link.href}
@@ -72,7 +72,7 @@ export default function Navbar() {
                   )}
                 >
                   {link.label}
-                  {link.children && <ChevronDown className="w-4 h-4" />}
+                  {(link as any).children && <ChevronDown className="w-4 h-4" />}
                 </Link>
 
                 {/* Dropdown indicator */}
@@ -85,7 +85,7 @@ export default function Navbar() {
                 )}
 
                 {/* Desktop Dropdown */}
-                {link.children && (
+                {(link as any).children && (
                   <AnimatePresence>
                     {activeDropdown === link.label && (
                       <motion.div
@@ -95,7 +95,7 @@ export default function Navbar() {
                         transition={{ duration: 0.2 }}
                         className="absolute top-full left-0 w-48 bg-white shadow-lg rounded-lg overflow-hidden py-2 border border-gray-100"
                       >
-                        {link.children.map((child) => (
+                        {(link as any).children.map((child: any) => (
                           <Link
                             key={child.label}
                             href={child.href}
@@ -167,9 +167,9 @@ export default function Navbar() {
                   >
                     {link.label}
                   </Link>
-                  {link.children && (
+                  {(link as any).children && (
                     <div className="pl-4 flex flex-col gap-2 border-l-2 border-gray-100 ml-2">
-                      {link.children.map((child) => (
+                      {(link as any).children.map((child: any) => (
                         <Link
                           key={child.label}
                           href={child.href}
